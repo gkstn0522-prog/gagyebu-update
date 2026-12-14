@@ -1,0 +1,7 @@
+{
+ "build": 10,
+ "needsNative": 4,
+ "note": "정산 고르기 · 카드 실적 목표 · 자동 업데이트",
+ "sha256": "8bf04420f8ab4d651e74836779af0a21f3cca153f2db6ff34f0c717b6f85af59",
+ "size": 193199
+}
