@@ -1,7 +1,7 @@
 {
- "build": 11,
- "needsNative": 5,
- "note": "자동 백업 · 폰 알림 · 위젯 · 앱 잠금 · 고정지출 자동 찾기",
- "sha256": "ea6a0644e97ac5c348f28d079a3fa6c6c4d830e7a0058aec4c2d00b905da2339",
- "size": 200344
+ "build": 12,
+ "needsNative": 6,
+ "note": "알림 진단 · 폰 밖 백업 · 엑셀(CSV) 내보내기",
+ "sha256": "9cefe784c8b1a9589f0aa6ea7752c7fc57ca433001768a59230279322d68afe8",
+ "size": 209060
 }
