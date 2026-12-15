@@ -1,7 +1,7 @@
 {
- "build": 14,
- "needsNative": 7,
- "note": "1년 통계 · 저축할 수 있는 돈 · 방 꾸미기(도토리 보상)",
- "sha256": "6ae4acd3d03ea97fb2a579014385c08c10f47cf23ef392d1ec6cd6e139d68f1a",
- "size": 231654
+ "build": 15,
+ "needsNative": 8,
+ "note": "새 옷 74벌 · 가구 46개 · 배경 5장",
+ "sha256": "72f193628c5ce407bc613d8968ebb843b5821844f97ea773db9ebf35aa50bbf4",
+ "size": 241264
 }
