@@ -1,7 +1,7 @@
 {
- "build": 16,
- "needsNative": 9,
- "note": "그 외 탭: 오늘 날씨 · 일정 · 영양제 체크",
- "sha256": "fecb78e5f14188b5b80a186ffac703b804527866da93401f9d590712a27d9c6a",
- "size": 257453
+ "build": 17,
+ "needsNative": 8,
+ "note": "2.5 화면으로 되돌림 (그 외 탭 보류)",
+ "sha256": "7b2df7d560d5c95f39f438cd44a3f7125158fae7710c962bb797462eb6df3d9b",
+ "size": 241264
 }
