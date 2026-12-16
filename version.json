@@ -1,7 +1,7 @@
 {
- "build": 15,
- "needsNative": 8,
- "note": "새 옷 74벌 · 가구 46개 · 배경 5장",
- "sha256": "72f193628c5ce407bc613d8968ebb843b5821844f97ea773db9ebf35aa50bbf4",
- "size": 241264
+ "build": 16,
+ "needsNative": 9,
+ "note": "그 외 탭: 오늘 날씨 · 일정 · 영양제 체크",
+ "sha256": "fecb78e5f14188b5b80a186ffac703b804527866da93401f9d590712a27d9c6a",
+ "size": 257453
 }
