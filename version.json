@@ -1,7 +1,7 @@
 {
- "build": 22,
+ "build": 23,
  "needsNative": 8,
- "note": "카테고리 예산·통계에서 카테고리를 누르면 그 달 내역이 보여요",
- "sha256": "2ef7ecce8e428f9792af198d4f0ba9bd0bcb7fb3be327a54a28c409594e35f69",
- "size": 281242
+ "note": "들어온 돈 모아 보기 (한눈에의 들어온 돈을 누르거나 통계 탭)",
+ "sha256": "1f9e8ff31aa73b5679902ed8178c74bdbf64086dbebc0ce9e08074aea74f7bb1",
+ "size": 284929
 }
